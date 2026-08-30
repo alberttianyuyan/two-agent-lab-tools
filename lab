@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+# Launch Two Agent Lab on the Linux runtime.
+set -euo pipefail
+ROOT="$(cd "$(dirname "$0")" && pwd)"
+cd "$ROOT"
+PY="$ROOT/.venv-linux/bin/python"
+
+if [[ ! -x "$PY" ]]; then
+  echo "Missing Linux venv at .venv-linux." >&2
+  echo "From this folder run:" >&2
+  echo "  python3 -m pip install --user virtualenv" >&2
+  echo "  python3 -m virtualenv .venv-linux" >&2
+  echo "  .venv-linux/bin/python -m pip install -r requirements.txt" >&2
+  exit 1
+fi
+
+exec "$PY" main.py "$@"

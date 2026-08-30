@@ -1,0 +1,26 @@
+.env
+.venv/
+.venv-linux/
+.DS_Store
+Thumbs.db
+*.egg-info/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+outputs/*.md
+outputs/*.json
+outputs/*.html
+outputs/*.py
+outputs/*.js
+outputs/*.css
+outputs/*.png
+outputs/_ui_task.txt
+!outputs/.gitkeep
+
+workspace/*
+!workspace/sample_data.csv
+
+# Local only — lecture lives on the website, not the public repo
+initial.md
+lecture/
